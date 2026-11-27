@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /book/confirmation
+
+Sitemap: https://crosstech.in/dr-rohan-cardiology/sitemap.xml

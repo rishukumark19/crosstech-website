@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:I[97367,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[97367,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"ViewportBoundary"]
+8:I[97367,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"MetadataBoundary"]
+6:X
+26:X
+26:C
+0:{"buildId":"O3ate__pdfMKaqU_f4hcj","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-surface py-space-xl","style":{"paddingBottom":"calc(var(--mobile-bar-height, 0px) + 1.5rem)"},"children":["$","div",null,{"className":"max-w-3xl mx-auto px-margin","children":[["$","h1",null,{"className":"text-headline-lg-mobile md:text-headline-md font-display font-bold text-on-surface mb-space-lg","children":"Medical Disclaimer"}],["$","div",null,{"className":"bg-error-container/40 rounded-lg p-space-md mb-space-lg flex items-start gap-space-sm","children":[["$","span",null,{"className":"material-symbols-outlined text-error text-[24px] shrink-0 mt-0.5 material-symbols-filled","children":"warning"}],["$","p",null,{"className":"text-body-sm text-on-error-container font-display font-semibold","children":"This website provides general health information for educational purposes only. It does not constitute medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider for medical decisions."}]]}],["$","div",null,{"className":"flex flex-col gap-space-md text-body-md text-secondary leading-relaxed","children":[["$","p",null,{"children":["The information contained on this website is provided by ","Dr. Rohan Sharma",", ","Senior Interventional Cardiologist",", for general informational and educational purposes only. It is not intended as, and should not be construed as, medical advice."]}],["$","h2",null,{"className":"text-title-md font-display font-bold text-on-surface","children":"No Doctor-Patient Relationship"}],["$","p",null,{"children":"Use of this website or communication through it (including WhatsApp or contact forms) does not establish a doctor-patient relationship. A formal clinical consultation is required before any diagnosis, treatment recommendation, or prescription is valid."}],["$","h2",null,{"className":"text-title-md font-display font-bold text-on-surface","children":"Emergency Situations"}],["$","p",null,{"children":["If you or someone you know is experiencing a medical emergency — including severe chest pain, breathlessness, loss of consciousness, or stroke symptoms — call ",["$","strong",null,{"className":"text-on-surface","children":"102 / 108"}]," immediately. Do not use this website or WhatsApp for emergencies."]}],["$","h2",null,{"className":"text-title-md font-display font-bold text-on-surface","children":"Accuracy of Information"}],["$","p",null,{"children":"While every effort is made to ensure the accuracy of clinical content on this website, medical knowledge evolves rapidly. Content on this site should not replace guidance from your treating physician. Always verify medication dosages and treatment protocols with your own doctor."}],["$","h2",null,{"className":"text-title-md font-display font-bold text-on-surface","children":"NMC Compliance"}],["$","p",null,{"children":"This practice operates under the guidelines of the National Medical Commission (NMC) of India. All digital prescriptions issued are NMC-compliant. Advertisements and patient testimonials comply with MCI/NMC ethical guidelines."}],["$","p",null,{"className":"text-label-sm text-outline","children":["NMC Registration: ","#54219"," | Last reviewed: ",2026]}]]}]]}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Medical Disclaimer | Dr. Rohan Sharma — Cardiologist"}],["$","meta","1",{"name":"description","content":"Book a consultation with Dr. Rohan Sharma, Senior Interventional Cardiologist (AIIMS New Delhi)."}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]}]}],"$L22"]}],"isPartial":"$@23","staleTime":"$6","varyParams":null},{"rsc":"$L24","isPartial":"$@25","staleTime":"$6","varyParams":"$26"}],"isUpgradeableISRFallback":false,"a":"$@27","rootVaryParams":null,"needsRuntimeRequest":"$@28"}
+29:I[27201,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"IconMark"]
+2a:I[39756,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"default"]
+2b:I[37457,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"default"]
+4:null
+9:["$","meta","2",{"name":"author","content":"Dr. Rohan Sharma"}]
+a:["$","meta","3",{"name":"keywords","content":"cardiologist new delhi, interventional cardiologist delhi, angioplasty specialist, heart specialist delhi"}]
+b:["$","meta","4",{"name":"creator","content":"Dr. Rohan Sharma"}]
+c:["$","meta","5",{"name":"robots","content":"index, follow"}]
+d:["$","meta","6",{"name":"googlebot","content":"index, follow"}]
+e:["$","meta","7",{"property":"og:title","content":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}]
+f:["$","meta","8",{"property":"og:description","content":"Book a consultation with Dr. Rohan Sharma, Senior Interventional Cardiologist (AIIMS New Delhi)."}]
+10:["$","meta","9",{"property":"og:url","content":"https://crosstech.in/dr-rohan-cardiology"}]
+11:["$","meta","10",{"property":"og:site_name","content":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}]
+12:["$","meta","11",{"property":"og:locale","content":"en_IN"}]
+13:["$","meta","12",{"property":"og:image","content":"https://crosstech.in/dr-rohan-cardiology/og-image.jpg"}]
+14:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+15:["$","meta","14",{"property":"og:image:height","content":"630"}]
+16:["$","meta","15",{"property":"og:image:alt","content":"Dr. Rohan Sharma — Senior Interventional Cardiologist"}]
+17:["$","meta","16",{"property":"og:type","content":"website"}]
+18:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+19:["$","meta","18",{"name":"twitter:title","content":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}]
+1a:["$","meta","19",{"name":"twitter:description","content":"Book a consultation with Dr. Rohan Sharma, Senior Interventional Cardiologist (AIIMS New Delhi)."}]
+1b:["$","meta","20",{"name":"twitter:image","content":"https://crosstech.in/dr-rohan-cardiology/og-image.jpg"}]
+1c:["$","meta","21",{"name":"twitter:image:alt","content":"Dr. Rohan Sharma — Senior Interventional Cardiologist"}]
+1d:["$","meta","22",{"name":"twitter:image:width","content":"1200"}]
+1e:["$","meta","23",{"name":"twitter:image:height","content":"630"}]
+1f:["$","link","24",{"rel":"icon","href":"/favicon.ico"}]
+20:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+21:["$","$L29","26",{}]
+22:["$","meta",null,{"name":"next-size-adjust","content":""}]
+24:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+28:true
+6:300
+6:C
+27:0
+23:"$undefined"
+25:"$undefined"
+5:"$undefined"
