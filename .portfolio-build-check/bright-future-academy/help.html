@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Help & Access Support — Bright Future Academy</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Material Symbols Outlined -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" crossorigin href="/bright-future-academy/assets/main-DavlnH-p.css">
+</head>
+<body class="bg-[#F8FAF9] text-[#1E293B] font-sans antialiased selection:bg-[#20B486] selection:text-white min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <nav class="bg-white border-b border-[#E2E8F0] py-4 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="./index.html" class="flex items-center gap-2 text-decoration-none group">
+        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-[#E8F7F0] text-[#20B486] flex items-center justify-center group-hover:scale-105 transition-transform shadow-xs shrink-0">
+          <span class="material-symbols-outlined text-[20px] sm:text-[24px]">menu_book</span>
+        </div>
+        <span class="font-extrabold text-base sm:text-xl tracking-tight text-[#0F172A]">Bright Future <span class="text-[#20B486]">Academy</span></span>
+      </a>
+
+      <a href="./checkout.html" class="text-xs font-bold text-[#20B486] hover:underline">Go to Checkout</a>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-3xl mx-auto px-4 py-12 w-full space-y-8">
+
+    <div>
+      <span class="text-xs font-bold uppercase tracking-wider text-[#20B486] bg-[#E8F7F0] px-3 py-1 rounded-full">
+        Self-Serve Support Center
+      </span>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-[#0F172A] mt-3">Study Notes Access & Payment Help</h1>
+      <p class="text-xs sm:text-sm text-[#64748B] mt-1.5">
+        Need assistance with your Google Drive permissions, entered the wrong email, or have a question? We resolve most queries instantly.
+      </p>
+    </div>
+
+    <!-- Card 1: Check Access Status by Email -->
+    <div class="bg-white rounded-2xl border border-[#E2E8F0] p-6 shadow-xs space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-[#E8F7F0] text-[#20B486] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]">folder_shared</span>
+        </div>
+        <div>
+          <h2 class="text-base font-bold text-[#0F172A]">Check Your Google Drive Access Status</h2>
+          <p class="text-xs text-[#64748B]">Verify if your email address is active in our automated enrollment system.</p>
+        </div>
+      </div>
+
+      <form id="check-status-form" class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-[#475569] mb-1">Your Registered Gmail Address</label>
+          <div class="flex gap-2">
+            <input 
+              id="lookup-email" 
+              type="email" 
+              required 
+              placeholder="student@gmail.com" 
+              class="flex-1 h-11 px-3.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#0F172A] focus:border-[#20B486] outline-none"
+            />
+            <button 
+              type="submit" 
+              class="px-5 h-11 rounded-xl bg-[#20B486] hover:bg-[#1A966E] text-white font-bold text-xs transition-all shrink-0 flex items-center gap-1.5"
+            >
+              <span class="material-symbols-outlined text-[16px]">search</span>
+              <span>Check Access</span>
+            </button>
+          </div>
+        </div>
+        <div id="lookup-result" class="hidden p-3.5 rounded-xl text-xs"></div>
+      </form>
+    </div>
+
+    <!-- Card 2: Update Wrong Email -->
+    <div class="bg-white rounded-2xl border border-[#E2E8F0] p-6 shadow-xs space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-amber-50 text-[#F59E0B] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]">edit_note</span>
+        </div>
+        <div>
+          <h2 class="text-base font-bold text-[#0F172A]">Entered the Wrong Gmail Address?</h2>
+          <p class="text-xs text-[#64748B]">Request an instant update to re-route your Google Drive folder access.</p>
+        </div>
+      </div>
+
+      <form id="update-email-form" class="space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-[#475569] mb-1">Old / Mistyped Email</label>
+            <input 
+              id="old-email" 
+              type="email" 
+              required 
+              placeholder="mistyped@gmail.com" 
+              class="w-full h-11 px-3.5 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#0F172A] focus:border-[#20B486] outline-none"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-[#475569] mb-1">New Correct Gmail</label>
+            <input 
+              id="new-email" 
+              type="email" 
+              required 
+              placeholder="correct@gmail.com" 
+              class="w-full h-11 px-3.5 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#0F172A] focus:border-[#20B486] outline-none"
+            />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-[#475569] mb-1">WhatsApp Mobile Number used at payment</label>
+          <input 
+            id="correction-phone" 
+            type="tel" 
+            required 
+            placeholder="98765 43210" 
+            class="w-full h-11 px-3.5 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#0F172A] focus:border-[#20B486] outline-none"
+          />
+        </div>
+        <button 
+          type="submit" 
+          class="w-full py-3 bg-[#17252A] hover:bg-[#20B486] text-white font-bold text-xs rounded-xl transition-all shadow-xs"
+        >
+          Submit Correction & Re-Grant Drive Access
+        </button>
+        <div id="correction-result" class="hidden p-3.5 rounded-xl text-xs"></div>
+      </form>
+    </div>
+
+    <!-- Card 3: WhatsApp Direct Help -->
+    <div class="bg-[#E8F7F0] rounded-2xl p-6 border border-[#20B486]/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3.5 text-left">
+        <div class="w-12 h-12 rounded-2xl bg-white text-[#20B486] flex items-center justify-center shadow-xs shrink-0">
+          <span class="material-symbols-outlined text-[28px]">chat</span>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-[#0F172A]">Prefer WhatsApp Support?</h3>
+          <p class="text-xs text-[#0F5132]">Chat with our senior academic counselor for any questions about notes or access.</p>
+        </div>
+      </div>
+      <a 
+        href="https://wa.me/919876543210?text=Hello%20Bright%20Future%20Academy%20Support%2C%20I%20need%20help%20with%20my%20study%20notes%20access." 
+        target="_blank" 
+        rel="noopener"
+        class="w-full sm:w-auto px-5 py-3 rounded-xl bg-[#20B486] hover:bg-[#1A966E] text-white font-bold text-xs shadow-md transition-all whitespace-nowrap text-center"
+      >
+        Chat on WhatsApp (+91 98765 43210)
+      </a>
+    </div>
+
+  </main>
+
+  <footer class="border-t border-[#E2E8F0] bg-white py-6 text-center text-xs text-[#64748B]">
+    <p>© 2026 Bright Future Academy. Managed by <a href="https://crosstech.in" target="_blank" class="text-[#20B486] font-semibold">crosstech.in</a>.</p>
+  </footer>
+
+  <script>
+    // Status check handler
+    document.getElementById('check-status-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('lookup-email').value.trim();
+      const resultBox = document.getElementById('lookup-result');
+      resultBox.className = 'p-3.5 rounded-xl text-xs bg-gray-100 text-gray-700 block';
+      resultBox.textContent = 'Checking database records…';
+
+      try {
+        const res = await fetch(`/api/check-access?email=${encodeURIComponent(email)}`);
+        const data = await res.json();
+
+        if (data.has_access) {
+          resultBox.className = 'p-3.5 rounded-xl text-xs bg-[#E8F7F0] text-[#0F5132] border border-[#20B486]/30 block';
+          resultBox.innerHTML = `<strong>Access Active! ✓</strong> Google Drive folder permissions are active for <em>${email}</em>. <a href="https://drive.google.com" target="_blank" class="underline font-bold">Open Google Drive</a> and look under "Shared with me".`;
+        } else {
+          resultBox.className = 'p-3.5 rounded-xl text-xs bg-amber-50 text-amber-800 border border-amber-200 block';
+          resultBox.innerHTML = `No completed enrollment found for <em>${email}</em>. If you just paid, please allow up to 2 minutes or <a href="./checkout.html" class="underline font-bold">complete your enrollment here</a>.`;
+        }
+      } catch (err) {
+        resultBox.className = 'p-3.5 rounded-xl text-xs bg-gray-100 text-gray-700 block';
+        resultBox.textContent = 'Could not connect to access server. Please contact WhatsApp support.';
+      }
+    });
+
+    // Email correction handler
+    document.getElementById('update-email-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const oldEmail = document.getElementById('old-email').value.trim();
+      const newEmail = document.getElementById('new-email').value.trim();
+      const phone = document.getElementById('correction-phone').value.trim();
+      const resultBox = document.getElementById('correction-result');
+      
+      resultBox.className = 'p-3.5 rounded-xl text-xs bg-gray-100 text-gray-700 block';
+      resultBox.textContent = 'Submitting email correction request…';
+
+      try {
+        const res = await fetch('/api/update-email', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ old_email: oldEmail, new_email: newEmail, phone })
+        });
+        const data = await res.json();
+
+        if (res.ok && data.success) {
+          resultBox.className = 'p-3.5 rounded-xl text-xs bg-[#E8F7F0] text-[#0F5132] border border-[#20B486]/30 block';
+          resultBox.innerHTML = `<strong>Correction Submitted! ✓</strong> Google Drive permissions will update to <em>${newEmail}</em> within 5 minutes.`;
+        } else {
+          resultBox.className = 'p-3.5 rounded-xl text-xs bg-amber-50 text-amber-800 border border-amber-200 block';
+          resultBox.textContent = data.error || 'Could not find a paid order matching those details. Please message us on WhatsApp.';
+        }
+      } catch {
+        resultBox.className = 'p-3.5 rounded-xl text-xs bg-red-50 text-red-700 block';
+        resultBox.textContent = 'Submission failed. Please contact WhatsApp support for manual verification.';
+      }
+    });
+  </script>
+</body>
+</html>

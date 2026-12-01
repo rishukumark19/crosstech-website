@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:I[22016,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],""]
+3:I[97367,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"ViewportBoundary"]
+9:I[97367,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"MetadataBoundary"]
+7:X
+21:X
+21:C
+0:{"buildId":"O3ate__pdfMKaqU_f4hcj","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-surface flex items-center justify-center px-margin py-space-xl","style":{"paddingBottom":"calc(var(--mobile-bar-height, 0px) + 1.5rem)"},"children":["$","div",null,{"className":"max-w-md w-full text-center flex flex-col items-center gap-space-lg","children":[["$","div",null,{"className":"relative","children":[["$","div",null,{"className":"text-[96px] sm:text-[120px] font-display font-extrabold text-primary leading-none select-none opacity-10","children":"404"}],["$","div",null,{"className":"absolute inset-0 flex items-center justify-center","children":["$","div",null,{"className":"w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-primary-container/20 flex items-center justify-center","children":["$","span",null,{"className":"material-symbols-outlined text-[40px] sm:text-[48px] text-primary","children":"search_off"}]}]}]]}],["$","div",null,{"children":[["$","h1",null,{"className":"text-headline-md font-display font-bold text-on-surface","children":"Page Not Found"}],["$","p",null,{"className":"text-body-md text-on-surface-variant mt-space-xs","children":"This page doesn't exist or may have moved. Let's get you back on track."}]]}],["$","div",null,{"className":"flex flex-col w-full gap-space-xs","children":[["$","$L2",null,{"href":"/","className":"flex items-center justify-center gap-space-xs py-[14px] rounded-full bg-primary text-on-primary text-label-lg font-display font-bold hover:opacity-90 active:scale-[0.98] transition-all min-h-[48px]","children":[["$","span",null,{"className":"material-symbols-outlined text-[20px]","children":"home"}],"Go to Homepage"]}],["$","$L2",null,{"href":"/book","className":"flex items-center justify-center gap-space-xs py-[14px] rounded-full bg-surface-container text-on-surface text-label-md font-display font-bold border border-outline-variant hover:bg-surface-container-high active:scale-[0.98] transition-all min-h-[48px]","children":"Book Appointment"}],["$","a",null,{"href":"https://wa.me/919810123456?text=Hello%20%F0%9F%99%8F%0AI%20would%20like%20to%20enquire%20about%20an%20appointment%20with%20Dr.%20Sharma.%20Could%20you%20please%20share%20the%20available%20dates%20and%20clinics%3F","target":"_blank","rel":"noopener noreferrer","className":"flex items-center justify-center gap-space-xs py-[14px] rounded-full bg-surface-container text-on-surface text-label-md font-display font-semibold hover:bg-surface-container-high active:scale-[0.98] transition-all min-h-[48px]","children":[["$","span",null,{"className":"material-symbols-outlined text-[18px] text-tertiary","children":"chat"}],"Need Help? WhatsApp Us"]}]]}],["$","p",null,{"className":"text-body-sm text-on-surface-variant","children":["Dr. Rohan Sharma"," • ","+91 9810123456"]}]]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}],["$","meta","1",{"name":"description","content":"Book a consultation with Dr. Rohan Sharma, Senior Interventional Cardiologist (AIIMS New Delhi)."}],["$","meta","2",{"name":"author","content":"Dr. Rohan Sharma"}],["$","meta","3",{"name":"keywords","content":"cardiologist new delhi, interventional cardiologist delhi, angioplasty specialist, heart specialist delhi"}],["$","meta","4",{"name":"creator","content":"Dr. Rohan Sharma"}],["$","meta","5",{"name":"robots","content":"index, follow"}],["$","meta","6",{"name":"googlebot","content":"index, follow"}],["$","meta","7",{"property":"og:title","content":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c"]}]}]}],"$L1d"]}],"isPartial":"$@1e","staleTime":"$7","varyParams":null},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$7","varyParams":"$21"}],"isUpgradeableISRFallback":false,"a":"$@22","rootVaryParams":null,"needsRuntimeRequest":"$@23"}
+24:I[27201,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"IconMark"]
+25:I[39756,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"default"]
+26:I[37457,["/dr-rohan-cardiology/_next/static/chunks/0h2qsuyze9ds1.js","/dr-rohan-cardiology/_next/static/chunks/02nrt39-vkn0k.js"],"default"]
+5:null
+a:["$","meta","8",{"property":"og:description","content":"Book a consultation with Dr. Rohan Sharma, Senior Interventional Cardiologist (AIIMS New Delhi)."}]
+b:["$","meta","9",{"property":"og:url","content":"https://crosstech.in/dr-rohan-cardiology"}]
+c:["$","meta","10",{"property":"og:site_name","content":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}]
+d:["$","meta","11",{"property":"og:locale","content":"en_IN"}]
+e:["$","meta","12",{"property":"og:image","content":"https://crosstech.in/dr-rohan-cardiology/og-image.jpg"}]
+f:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+10:["$","meta","14",{"property":"og:image:height","content":"630"}]
+11:["$","meta","15",{"property":"og:image:alt","content":"Dr. Rohan Sharma — Senior Interventional Cardiologist"}]
+12:["$","meta","16",{"property":"og:type","content":"website"}]
+13:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+14:["$","meta","18",{"name":"twitter:title","content":"Dr. Rohan Sharma — Interventional Cardiologist, New Delhi"}]
+15:["$","meta","19",{"name":"twitter:description","content":"Book a consultation with Dr. Rohan Sharma, Senior Interventional Cardiologist (AIIMS New Delhi)."}]
+16:["$","meta","20",{"name":"twitter:image","content":"https://crosstech.in/dr-rohan-cardiology/og-image.jpg"}]
+17:["$","meta","21",{"name":"twitter:image:alt","content":"Dr. Rohan Sharma — Senior Interventional Cardiologist"}]
+18:["$","meta","22",{"name":"twitter:image:width","content":"1200"}]
+19:["$","meta","23",{"name":"twitter:image:height","content":"630"}]
+1a:["$","link","24",{"rel":"icon","href":"/favicon.ico"}]
+1b:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+1c:["$","$L24","26",{}]
+1d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1f:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+23:true
+7:300
+7:C
+22:0
+1e:"$undefined"
+20:"$undefined"
+6:"$undefined"
